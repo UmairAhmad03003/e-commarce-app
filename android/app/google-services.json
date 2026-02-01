@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "351838401795",
+    "project_id": "e-commarce-project-cd1e2",
+    "storage_bucket": "e-commarce-project-cd1e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351838401795:android:0e6148d490caa769072536",
+        "android_client_info": {
+          "package_name": "com.example.e_com_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIXZ4If1Geq-c_a9mCL8j9NzFYJPhTEdI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
